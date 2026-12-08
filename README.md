@@ -1,19 +1,19 @@
 # Document Workbench benchmark tracker
 
-Standalone static GitHub Pages site for synthetic document-task results. Planned coverage and completed observations are kept distinct; incomplete formats remain pending.
+Standalone static GitHub Pages site for synthetic document-task results. Original isolated baseline, one-chat shared-context batches, and parser-assisted local inference are separate conditions; planned coverage and completed observations are kept distinct.
 
 ## Scope and public safety
 The public aggregate JSON is allowlist-only. Never copy raw run rows, session identifiers, evaluator-only keys, backups, credentials/configuration, local paths or telemetry records here. The exporter reads a local snapshot and writes only approved aggregates. The study is independent and synthetic, not a vendor endorsement or production-readiness assessment. Unavailable telemetry is never zero-filled.
 
 ## Refresh aggregates
-Provide paths as command-line arguments; keep the source snapshot outside this repository:
+Provide source paths as command-line arguments; keep all grading/source summaries outside this repository. After both separate shared-context batch grading summaries and a completed local-run metrics summary are available, publish them together with the original baseline. Local task-quality grading may still be pending:
 
 ```sh
-python -I scripts/export_public_summary.py /path/to/local/verified_results_snapshot.json data/benchmark-summary.json
+python -I scripts/export_public_summary.py /path/to/local/verified_results_snapshot.json data/benchmark-summary.json --excel-batch /path/to/luna_excel_batched/grading_summary.json --pdf-batch /path/to/luna_pdf_batched/grading_summary.json --local-summary /path/to/bonsai17_local_matched/local_summary.json --local-comparison /path/to/bonsai17_local_matched/comparison_public_summary.json
 python -I -m unittest discover -s tests -v
 ```
 
-Review the output JSON before publishing. It validates run rollups and emits only aggregate quality, by-format counts/scores, access counts and explicit scope/telemetry notes. Only individually reviewed public artifacts belong under `assets/`. Never add the study workbook, raw sessions, downloaded models, evaluator-only materials or local logs.
+The exporter independently reconciles the Excel run-score and task subtotals and checks all PDF per-attempt status/scores against the graded denominators. It writes only allowlisted aggregates/caveats, never task/run identifiers or raw rows. Review the output JSON and site rendering before publishing. These batches ran R1/R2 in a single shared chat context; they are task-output evidence, not independent reliability evidence, and remain separate from the original isolated baseline. PDF accessible-output mean is reported with its 8/16 completion; blocked attempts receiving rubric credit do not demonstrate content extraction. Excel grades apply to repaired saved artifacts and not necessarily original unmodified outputs. Only individually reviewed public artifacts belong under `assets/`. Never add the study workbook, raw sessions, downloaded models, evaluator-only materials or local logs.
 
 ## Hosting
 Plain HTML, CSS and JavaScript. GitHub Pages can serve repository root on `main`; no build step or third-party runtime dependency is required. A web font is optional; system fallbacks are configured.

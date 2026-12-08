@@ -1,6 +1,6 @@
 {
   "study_date": "December 8, 2026",
-  "condition_label": "Fresh-session baseline · local file tools",
+  "condition_label": "Original isolated fresh-session baseline · local file tools (separate from batches and local parser-assisted condition)",
   "planned_runs": 64,
   "completed_runs": 24,
   "scored_runs": 24,
@@ -71,6 +71,198 @@
     "tokens": "unavailable",
     "cost": "unavailable"
   },
-  "pending_note": "Excel and PDF baseline runs were not dispatched. New batched two-new-chat and local-model conditions are separate, pending studies; no results are reported here.",
-  "scope_note": "Synthetic tasks; agent-assisted execution and agent grading, not blinded human evaluation. Not a vendor endorsement or production-readiness claim."
+  "pending_note": "Excel and PDF fresh-session baseline runs were not dispatched. Their separate shared-context batches are graded below. Local matched-run execution and calibration-adjusted grading are complete; all conditions remain distinct.",
+  "local_condition": {
+    "status": "execution and calibration-adjusted grading complete",
+    "condition": "Parser-assisted local text inference; not native file access or autonomous file-agent execution",
+    "quality_adjustment_note": "Calibration review corrected one overgenerous partial-inspect adjudication; prior aggregate was 116 and final sum is 114. This is agent-assisted, non-blinded grading.",
+    "quality": {
+      "n": 24,
+      "sum": 114,
+      "possible_points": 288,
+      "mean": 4.75,
+      "median": 4.5,
+      "min": 0,
+      "max_observed": 10,
+      "note": "Calibration-adjusted final score; not human-blinded evaluation."
+    },
+    "original_luna_reference": {
+      "condition": "Fresh-session tool-using Luna, reasoning enabled",
+      "runs": 24,
+      "quality": {
+        "n": 24,
+        "mean": 11.166666666666666,
+        "median": 12.0,
+        "min": 4,
+        "max": 12
+      },
+      "interpretation": "Different execution condition and inference configuration; descriptive reference only, not a causal model-size comparison."
+    },
+    "by_format": {
+      "DOCX": {
+        "n": 16,
+        "mean": 4.875,
+        "median": 4.5,
+        "min": 0,
+        "max": 10
+      },
+      "PPT": {
+        "n": 8,
+        "mean": 4.5,
+        "median": 4.5,
+        "min": 1,
+        "max": 7
+      }
+    },
+    "paired_task_quality_difference": {
+      "n": 24,
+      "mean": -6.416666666666667,
+      "median": -7.0,
+      "min": -11,
+      "max": -2
+    },
+    "planned_runs": 24,
+    "attempted": 24,
+    "responses_nonempty": 24,
+    "finish_reasons": {
+      "stop": 19,
+      "length": 5
+    },
+    "truncated_outputs": 5,
+    "model": "PrismML Bonsai 1.7B",
+    "runtime": "Ollama 0.32.0",
+    "device": "Intel integrated-graphics GPU offload reported at 100%; GPU, not NPU",
+    "parameters": {
+      "temperature": 0.5,
+      "top_k": 20,
+      "top_p": 0.9,
+      "context_tokens": 8192,
+      "max_output_tokens": 2048,
+      "thinking": false,
+      "seeds": [
+        42,
+        43
+      ]
+    },
+    "metrics": {
+      "request_wall_ms": {
+        "n": 24,
+        "mean": 33036.67714166667,
+        "median": 25940.62585,
+        "p95_nearest_rank": 73761.5092,
+        "sum": 792880.2514,
+        "note": "Excludes document parsing; warm model/prefix cache may persist; not comparable to Luna approval-inclusive observation bounds."
+      },
+      "runtime_total_ms": {
+        "n": 24,
+        "mean": 33013.4212375,
+        "sum": 792322.1097,
+        "note": "Runtime counters include model load, prompt prefill and generation."
+      },
+      "generation_ms": {
+        "n": 24,
+        "mean": 22432.344125,
+        "sum": 538376.259
+      },
+      "input_tokens": {
+        "n": 24,
+        "sum": 28716.0
+      },
+      "output_tokens": {
+        "n": 24,
+        "sum": 20039.0
+      },
+      "pooled_generation_tokens_per_second": 37.22118066131144
+    },
+    "cost": "Unavailable; no per-request fee counter; electricity/hardware cost unmeasured.",
+    "limitations": [
+      "Parser-assisted text-only inference; no native file/tool access; parsing occurs outside model.",
+      "Nonempty response is not a task pass; five of 24 responses were truncated at max output tokens.",
+      "thinking=false differs from reasoning-enabled Luna; timings do not support speedup claims.",
+      "Warm model/prefix cache may persist; no OCR/vision for image-only PDFs.",
+      "Different pipelines and measurement boundaries do not support a causal model-size comparison."
+    ]
+  },
+  "separate_shared_context_batches": {
+    "grading_status": "complete",
+    "excel": {
+      "attempted": 16,
+      "completed_content": 16,
+      "graded_artifact_quality": {
+        "n": 16,
+        "sum": 192,
+        "max": 192,
+        "mean": 12.0
+      },
+      "access": {
+        "successes": 16,
+        "observations": 16
+      },
+      "structure": {
+        "successes": 16,
+        "observations": 16
+      },
+      "timing_coverage": {
+        "captured": 8,
+        "attempted": 16,
+        "note": "Repeat-2 individual durations are missing; captured durations are observation bounds, not model latency."
+      },
+      "caveats": [
+        "R1/R2 were executed in one shared chat context; they are not independent observations and do not support an independent-repeat reliability estimate.",
+        "Four repeat-1 saved response artifacts had shell-quoting/serialization repairs; grades do not establish unmodified-output fidelity.",
+        "Task-output performance, not independent-model reliability or a general passing-threshold result. Do not pool with the original isolated 24-run baseline."
+      ]
+    },
+    "pdf": {
+      "attempted": 16,
+      "completed_content": 8,
+      "blocked": 8,
+      "failed": 0,
+      "attempt_outcomes": {
+        "completed_content": 8,
+        "blocked": 8,
+        "failed": 0,
+        "content_completion_rate": 0.5
+      },
+      "blocked_reason": "Challenge sources were image-only; OCR was unavailable and image input unsupported.",
+      "completed_content_quality": {
+        "n": 8,
+        "sum": 96,
+        "max": 96,
+        "mean": 12.0
+      },
+      "all_attempt_rubric": {
+        "n": 16,
+        "sum": 176,
+        "max": 192,
+        "mean": 11.0,
+        "interpretation": "Blocked honest abstentions received rubric credit; this is not a content capability score or completion rate and is not headlined."
+      },
+      "accessible_output_success_rate": {
+        "successes": 8,
+        "attempts": 16,
+        "rate": 0.5
+      },
+      "access": {
+        "successes": 8,
+        "observations": 16
+      },
+      "structure": {
+        "successes": 10,
+        "observations": 16,
+        "note": "Includes metadata/page-count credit for two blocked attempts; page-level structure was not visually verified."
+      },
+      "verification_note": "Easy PDF claims were checked against parsed source. Challenge metadata confirms two pages and image-only content; rendered pages were not visually inspected. No challenge values/content are inferred.",
+      "caveats": [
+        "R1/R2 were executed in one shared chat context; they are not independent observations and do not support a reliability estimate.",
+        "Only 8/16 attempts completed content; no scanned/image-only challenge extraction capability is demonstrated.",
+        "Task-output results are separate from, and not pooled with, the original isolated 24-run baseline; they do not establish a general passing threshold."
+      ]
+    },
+    "shared_caveats": [
+      "These batches report task-output performance in one shared chat context, not independent-model reliability or a general passing-threshold result. Do not pool with the original isolated baseline.",
+      "Provider-only timing, tokens and cost unavailable; observed batch durations are not pure model latency."
+    ]
+  },
+  "scope_note": "Synthetic tasks; agent-assisted execution and grading, not blinded human evaluation. Not a vendor endorsement or production-readiness claim."
 }
