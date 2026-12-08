@@ -1,0 +1,76 @@
+{
+  "study_date": "December 8, 2026",
+  "condition_label": "Fresh-session baseline · local file tools",
+  "planned_runs": 64,
+  "completed_runs": 24,
+  "scored_runs": 24,
+  "not_executed": 40,
+  "quality": {
+    "n": 24,
+    "mean": 11.166666666666666,
+    "median": 12.0,
+    "min": 4,
+    "max": 12
+  },
+  "by_format": {
+    "DOCX": {
+      "planned": 16,
+      "completed": 16,
+      "scored": 16,
+      "quality": {
+        "n": 16,
+        "mean": 10.8125,
+        "median": 12.0,
+        "min": 4,
+        "max": 12
+      }
+    },
+    "PPT": {
+      "planned": 16,
+      "completed": 8,
+      "scored": 8,
+      "quality": {
+        "n": 8,
+        "mean": 11.875,
+        "median": 12.0,
+        "min": 11,
+        "max": 12
+      }
+    },
+    "XLSX": {
+      "planned": 16,
+      "completed": 0,
+      "scored": 0,
+      "quality": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "PDF": {
+      "planned": 16,
+      "completed": 0,
+      "scored": 0,
+      "quality": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null
+      }
+    }
+  },
+  "access": {
+    "successes": 22,
+    "observations": 24
+  },
+  "telemetry": {
+    "provider_time": "unavailable",
+    "tokens": "unavailable",
+    "cost": "unavailable"
+  },
+  "pending_note": "Excel and PDF baseline runs were not dispatched. New batched two-new-chat and local-model conditions are separate, pending studies; no results are reported here.",
+  "scope_note": "Synthetic tasks; agent-assisted execution and agent grading, not blinded human evaluation. Not a vendor endorsement or production-readiness claim."
+}

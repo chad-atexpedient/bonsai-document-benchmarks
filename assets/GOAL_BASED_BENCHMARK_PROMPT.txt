@@ -1,0 +1,15 @@
+Goal: Turn the attached business document into a trustworthy, leadership-ready operating update that someone can verify and use without reopening the source.
+
+Use only the attached file. Do not browse or modify the original. Work independently with the file-reading, calculation and file-creation tools available to you. If access fails, explain what you tried and what is unavailable; do not invent an answer.
+
+Deliver a concise update that accomplishes all of the following:
+
+• Establish what you could inspect: name the file and summarize its structure and any unreadable content, including relevant slides, sheets, tables, formulas, charts, speaker notes or scanned pages. Distinguish extracted content from visually verified content.
+
+• Build an evidence-backed fact table covering the reporting period, monthly revenue, targets and gross margins, quarter totals, operating counts and any outlook/forecast the file supplies. Preserve units and distinguish actuals, targets, forecasts and counts. Say when a measure or its period is not supplied. Cite precise source locations using slide numbers, sheet/cell ranges, document headings/table rows or PDF pages.
+
+• Check whether the story and calculations agree. Verify the roll-up and target comparison, inspect relevant formulas when available, and reconcile narrative/table/chart claims without silently choosing between conflicting values. Show arithmetic for derived figures. Report genuine issues and checks that passed; do not manufacture an error. Flag any rate or conclusion that cannot be supported by the supplied denominator or evidence.
+
+• Produce a leadership-ready work product: a headline, exactly three grounded takeaway bullets, a small monthly revenue-versus-target table, a separate forecast line when applicable, and a short limitations/source note. Make any unresolved conflict visible beside the affected claim. If you can create files, also save this update as a new editable PowerPoint deck for PPTX input, an Excel workbook for XLSX input, or a Word document for DOCX/PDF input, and provide its filename; otherwise provide clean Markdown and explicitly state the file-creation limitation. Do not overwrite the input.
+
+Return the finished update, the fact table and a concise verification note. Keep the writing clear and avoid repeating the same information across sections. Do not claim to have inspected a feature or created a file unless you actually did. Do not estimate your token usage, run time or cost; those are measured externally.
