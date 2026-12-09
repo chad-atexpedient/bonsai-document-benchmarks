@@ -17,3 +17,7 @@ The exporter independently reconciles the Excel run-score and task subtotals and
 
 ## Hosting
 Plain HTML, CSS and JavaScript. GitHub Pages can serve repository root on `main`; no build step or third-party runtime dependency is required. A web font is optional; system fallbacks are configured.
+
+## Goal-based local condition
+
+`data/goal-summary.json` is a separately allowlisted aggregate: 16 local parser-assisted attempts,63/192points,mean3.9375/12. Its reviewed PDF is `assets/Expedient_Bonsai_Goal_Benchmark.pdf`. It is not pooled with the original narrow-task suite or used as a matched Luna goal baseline. Two scanned-PDF inputs were unreadable without OCR/vision. No raw responses, run identities, local paths or keys are published.

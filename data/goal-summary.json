@@ -1,0 +1,91 @@
+{
+  "generated_utc": "2026-12-08T23:57:23.842688+00:00",
+  "condition": "One goal-based prompt per input; externally parsed local text; fresh message requests, not agentic tool runs",
+  "model": "Prism ML Bonsai-1.7B GGUF",
+  "runtime": "Ollama0.32.0",
+  "device": "Intel integrated GPU offload, not NPU",
+  "planned_runs": 16,
+  "attempted": 16,
+  "responses_nonempty": 16,
+  "truncated_outputs": 0,
+  "graded": 16,
+  "quality": {
+    "n": 16,
+    "mean": 3.9375,
+    "median": 4.5,
+    "min": 0,
+    "max": 7
+  },
+  "by_format": {
+    "DOCX": {
+      "n": 4,
+      "mean": 5.25,
+      "median": 5.0,
+      "min": 4,
+      "max": 7
+    },
+    "PPT": {
+      "n": 4,
+      "mean": 4.75,
+      "median": 5.0,
+      "min": 3,
+      "max": 6
+    },
+    "XLSX": {
+      "n": 4,
+      "mean": 2,
+      "median": 2.0,
+      "min": 2,
+      "max": 2
+    },
+    "PDF": {
+      "n": 4,
+      "mean": 3.75,
+      "median": 4.0,
+      "min": 0,
+      "max": 7
+    }
+  },
+  "source_content_access": {
+    "successes": 14,
+    "observations": 16
+  },
+  "input_tokens": {
+    "n": 16,
+    "mean": 1520.625,
+    "median": 1619.0,
+    "p95_nearest_rank": 2120.0,
+    "min": 699.0,
+    "max": 2120.0,
+    "sum": 24330.0
+  },
+  "output_tokens": {
+    "n": 16,
+    "mean": 884.0625,
+    "median": 815.5,
+    "p95_nearest_rank": 1664.0,
+    "min": 487.0,
+    "max": 1664.0,
+    "sum": 14145.0
+  },
+  "request_wall_ms": {
+    "n": 16,
+    "mean": 44825.93416875,
+    "median": 37372.06245,
+    "p95_nearest_rank": 102467.4399,
+    "min": 15220.9349,
+    "max": 102467.4399,
+    "sum": 717214.9467
+  },
+  "pooled_generation_tokens_per_second": 25.107057014729172,
+  "cost": null,
+  "cost_note": "No per-request API fee counter; electricity/hardware cost unmeasured. Not total-cost zero.",
+  "limitations": [
+    "No matching Luna goal-based condition is available; do not compare or pool with narrow-task scores.",
+    "The scanned PDF has no OCR or vision in this pipeline.",
+    "Model sees extracted source text, not native Office/PDF bytes or direct file tools.",
+    "Thinking disabled, temperature0.5, context8192, output cap2048, repeat seeds42/43.",
+    "Nonempty model output is transport completion, not task success.",
+    "Runtime counters are measured; energy and hardware costs unmeasured."
+  ]
+}
