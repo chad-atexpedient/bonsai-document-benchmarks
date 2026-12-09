@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-12-09",
+  "capacity_check": {
+    "condition": "Largest tested official original Bonsai-family candidate on this host; pinned Q1_0 build",
+    "device": "CPU-only",
+    "context_tokens": 2048,
+    "pinned_source_sha256_verified": true,
+    "capacity_pass": true,
+    "definition": "Two bounded probes, each required to return a nonempty answer within 240 seconds while preserving a 2 GiB RAM reserve. This is a capacity check, not a quality benchmark or absolute device maximum.",
+    "probes": [
+      {
+        "name": "Smoke",
+        "status": "answered",
+        "wall_seconds": 37.05
+      },
+      {
+        "name": "Source check",
+        "status": "answered",
+        "wall_seconds": 120.91,
+        "generation_tokens_per_second": 1.22,
+        "minimum_available_ram_gib": 5.77
+      }
+    ],
+    "limitations": [
+      "Not a full benchmark or maximum-device-capacity claim.",
+      "Does not test all model families or NPU execution."
+    ]
+  },
+  "separate_tool_condition": {
+    "status": "partial; 8B tool suite incomplete",
+    "planned": 24,
+    "attempted": 6,
+    "answered": 2,
+    "other_attempts": {
+      "max_turns": 1,
+      "timeout_or_runtime_error": 3
+    },
+    "not_attempted": 18,
+    "not_attempted_reason": "Stopped by the 3 GiB preflight RAM guard.",
+    "tool_calls": 25,
+    "tool_errors": 0,
+    "document_reads": 6,
+    "artifacts_created": 0,
+    "attempted_subset_quality": {
+      "points": 17,
+      "mean_out_of_12": 2.83,
+      "n": 6,
+      "scores": [9, 8, 0, 0, 0, 0]
+    },
+    "interpretation": "The quality mean is only for the six attempted cases; it is not a completed 24-case suite and must not be pooled with the original benchmark.",
+    "same_model_text_control": "Queued but not run.",
+    "current_27b_tool_preflight": "Running; no completed result is reported.",
+    "failure_cause": "Unresolved between model behavior and dispatcher/tool interaction; not attributed solely to model size."
+  }
+}

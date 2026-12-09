@@ -24,3 +24,7 @@ Plain HTML, CSS and JavaScript. GitHub Pages can serve repository root on `main`
 ## Goal-based local condition
 
 `data/goal-summary.json` is a separately allowlisted aggregate: 16 local parser-assisted attempts,63/192points,mean3.9375/12. Its reviewed PDF is `assets/Expedient_Bonsai_Goal_Benchmark.pdf`. It is not pooled with the original narrow-task suite or used as a matched Luna goal baseline. Two scanned-PDF inputs were unreadable without OCR/vision. No raw responses, run identities, local paths or keys are published.
+
+## Local capacity and tool-status update
+
+`data/local-capacity-status.json` is an allowlisted summary of a bounded local CPU capacity check and a separate, incomplete model-invoked tool condition. The capacity result covers two nonempty-answer probes for the largest tested official original Bonsai-family candidate using a pinned Q1_0 build with verified source hash; it is not a full quality benchmark, an absolute device maximum, an all-family comparison or an NPU result. The tool-condition quality mean describes only six attempted cases; 18 of 24 planned cases were not attempted under the preflight RAM guard. It must not be presented as a completed suite or pooled with the historical benchmark. The same-model text control was not run and the 27B tool preflight remains pending. No raw run records, prompts, local paths, session IDs or model weights are included.
