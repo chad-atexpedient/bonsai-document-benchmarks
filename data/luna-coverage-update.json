@@ -1,0 +1,60 @@
+{
+  "reported_on": "2026-12-09",
+  "planned_unique_task_repeat_attempts": 64,
+  "attempt_coverage": {
+    "documented": 64,
+    "planned": 64,
+    "note": "Coverage counts attempts across distinct conditions; it is not a pooled quality score or proof of source access."
+  },
+  "conditions": [
+    {
+      "name": "Original isolated fresh-session baseline",
+      "attempts": 24,
+      "planned_unique_task_repeat_attempts": 64,
+      "quality_mean": 11.17,
+      "quality_scale_max": 12,
+      "note": "Published baseline remains unchanged."
+    },
+    {
+      "name": "PowerPoint repeat-2 shared-context batch",
+      "attempts": 8,
+      "graded": 8,
+      "quality_points": 90,
+      "quality_points_possible": 96,
+      "quality_mean": 11.25,
+      "quality_scale_max": 12
+    },
+    {
+      "name": "PDF OCR-enabled shared-context rerun",
+      "attempts": 8,
+      "graded": 8,
+      "quality_points": 96,
+      "quality_points_possible": 96,
+      "quality_mean": 12.0,
+      "quality_scale_max": 12,
+      "ocr": "Windows.Media.Ocr, English (en-US)",
+      "note": "Separate rerun; it does not replace the eight historically blocked OCR-disabled attempts. Responses were identical within each task's R1/R2 pair."
+    }
+  ],
+  "source_content_access": {
+    "original_condition_union_passes": 54,
+    "original_task_repeat_attempts": 64,
+    "original_condition_exceptions": {
+      "word_missing_path": 2,
+      "pdf_ocr_disabled_image_only_blocks": 8
+    },
+    "with_separate_ocr_enabled_reruns": {
+      "best_available_passes_across_original_task_slots": 62,
+      "original_task_slots": 64,
+      "remaining_word_missing_path_failures": 2,
+      "note": "Access evidence only; not a claim of complete content extraction or task correctness. The OCR-enabled reruns are separate additional observations."
+    }
+  },
+  "method_caveats": [
+    "The 64 original attempts span isolated and shared-context conditions; do not pool their quality scores.",
+    "The new PowerPoint and OCR-enabled PDF batches used shared chat context and agent-assisted, non-blinded grading; they do not establish independent repeatability or a general passing threshold.",
+    "PDF OCR reruns are additional to, and do not overwrite, the original blocked OCR-disabled PDF attempts.",
+    "Earlier local Bonsai inference used externally parsed text rather than Luna's local-file tools. A callable local file/tool harness is implemented; the actual model-invoked test is pending. No failure conclusion is inferred from model size alone.",
+    "The source corpus is unchanged."
+  ]
+}

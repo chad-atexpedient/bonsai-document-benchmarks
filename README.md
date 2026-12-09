@@ -15,6 +15,9 @@ python -I -m unittest discover -s tests -v
 
 The exporter independently reconciles the Excel run-score and task subtotals and checks all PDF per-attempt status/scores against the graded denominators. It writes only allowlisted aggregates/caveats, never task/run identifiers or raw rows. Review the output JSON and site rendering before publishing. These batches ran R1/R2 in a single shared chat context; they are task-output evidence, not independent reliability evidence, and remain separate from the original isolated baseline. PDF accessible-output mean is reported with its 8/16 completion; blocked attempts receiving rubric credit do not demonstrate content extraction. Excel grades apply to repaired saved artifacts and not necessarily original unmodified outputs. Only individually reviewed public artifacts belong under `assets/`. Never add the study workbook, raw sessions, downloaded models, evaluator-only materials or local logs.
 
+## Coverage update
+`data/luna-coverage-update.json` is a separate, allowlisted editorial snapshot of the reconciled 64 original task-repeat attempts and two newly graded shared-context batches. It preserves the 24-run isolated baseline and historical OCR-disabled PDF blocks, and reports access coverage without pooling quality. English Windows OCR was used for eight additional PDF reruns; those do not overwrite the blocked history. The local callable file/tool harness is implemented, but model-invoked testing remains pending. Source corpus unchanged. Keep all run identifiers, local paths, raw responses and evaluator-only data out of this public snapshot.
+
 ## Hosting
 Plain HTML, CSS and JavaScript. GitHub Pages can serve repository root on `main`; no build step or third-party runtime dependency is required. A web font is optional; system fallbacks are configured.
 
