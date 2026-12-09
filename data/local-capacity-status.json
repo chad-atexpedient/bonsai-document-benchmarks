@@ -28,7 +28,7 @@
     ]
   },
   "separate_tool_condition": {
-    "status": "partial; 8B tool suite incomplete",
+    "status": "partial; 8B tool suite incomplete; 27B preflight request timed out",
     "planned": 24,
     "attempted": 6,
     "answered": 2,
@@ -48,9 +48,27 @@
       "n": 6,
       "scores": [9, 8, 0, 0, 0, 0]
     },
-    "interpretation": "The quality mean is only for the six attempted cases; it is not a completed 24-case suite and must not be pooled with the original benchmark.",
-    "same_model_text_control": "Queued but not run.",
-    "current_27b_tool_preflight": "Running; no completed result is reported.",
+    "interpretation": "The quality mean is only for the six attempted 8B cases; it is not a completed 24-case suite and must not be pooled with the original benchmark. The 27B preflight also did not complete a response.",
+    "same_model_text_control": "Queued, then cancelled before running.",
+    "current_27b_tool_preflight": {
+      "status": "finished; timed out before first response",
+      "outcome": "runtime_error",
+      "requests_submitted": 1,
+      "elapsed_ms": 180052,
+      "responses_observed": 0,
+      "tool_calls_observed": 0,
+      "final_answer": "empty",
+      "document_content_read": false,
+      "quality": {
+        "points": 0,
+        "max": 12,
+        "interpretation": "Explicit noncompletion; not a generated answer or a model-quality result."
+      },
+      "runtime_token_usage": "unknown"
+    },
+    "tool_availability": "Tools were available; successful invocation and call performance remain unproven.",
+    "full_tool_suite_passed": false,
+    "retained_local_bonsai_model": "27B Q1_0 only; superseded 8B weights removed; unrelated models unchanged.",
     "failure_cause": "Unresolved between model behavior and dispatcher/tool interaction; not attributed solely to model size."
   }
 }
