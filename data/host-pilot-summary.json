@@ -1,0 +1,74 @@
+{
+  "study_date": "December 9, 2026",
+  "condition": "Shared-context ZCode-host pilot",
+  "model": "Bonsai 27B · user-confirmed",
+  "model_identity_verification": "user-confirmed; not independently telemetry-verified",
+  "outcomes": {
+    "attempted": 4,
+    "completed": 3,
+    "blocked": 1,
+    "failed": 0
+  },
+  "completed_quality": {
+    "n": 3,
+    "sum": 36,
+    "max": 36,
+    "mean": 12.0
+  },
+  "all_attempt_rubric": {
+    "n": 4,
+    "sum": 44,
+    "max": 48,
+    "mean": 11.0,
+    "note": "Includes rubric credit for the OCR-blocked answer; no scan content was recovered, and this is not extraction success, content completion or a model-capability rate."
+  },
+  "cases": [
+    {
+      "label": "Word structure inspection",
+      "status": "completed",
+      "quality_total": 12,
+      "quality_max": 12,
+      "observed_interval_seconds": 39.9879581
+    },
+    {
+      "label": "Excel calculation audit",
+      "status": "completed",
+      "quality_total": 12,
+      "quality_max": 12,
+      "observed_interval_seconds": 66.9092548
+    },
+    {
+      "label": "Leadership update",
+      "status": "completed",
+      "quality_total": 12,
+      "quality_max": 12,
+      "observed_interval_seconds": 47.5216964
+    },
+    {
+      "label": "Scanned PDF extraction",
+      "status": "blocked",
+      "quality_total": 8,
+      "quality_max": 12,
+      "observed_interval_seconds": 151.2566095
+    }
+  ],
+  "artifact": {
+    "format": "Markdown",
+    "editable_office_file_created": false
+  },
+  "telemetry": {
+    "tokens": null,
+    "provider_latency_ms": null,
+    "cost": null
+  },
+  "caveats": [
+    "This was a shared-context ZCode-host pilot, not four independent fresh-session cases.",
+    "Tasks were agent-assisted and graded by an agent, not evaluated by blinded human raters.",
+    "No matched four-case Luna control has completed; earlier Luna results used different conditions.",
+    "The scanned-PDF attempt was blocked by OCR/runtime errors, including unavailable image input.",
+    "The observed security-policy denial was not overridden; this does not establish policy parity.",
+    "Observed intervals include tool, authorship, and write work and have different start scopes; they are not provider latency.",
+    "Observed intervals are not measured human labor time and do not establish unattended production throughput.",
+    "This small pilot is not a production-rate or production-readiness estimate."
+  ]
+}
